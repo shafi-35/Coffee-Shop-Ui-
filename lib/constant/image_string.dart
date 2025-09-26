@@ -1,0 +1,1 @@
+const String startPageImage = 'assets/images/start_page/Onboarding.png';
