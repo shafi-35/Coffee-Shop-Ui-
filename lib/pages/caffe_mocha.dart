@@ -1,4 +1,5 @@
 import 'package:coffee_shop/pages/home_screen.dart';
+import 'package:coffee_shop/pages/order.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -34,7 +35,8 @@ class _CaffeMochaState extends State<CaffeMocha> {
         },
                       child: Icon(
                         Icons.keyboard_arrow_left,
-                        size: 30,
+                        color: Color(0XFF2A2A2A),
+                        size: 35,
                       ),
                     ),
                     Text(
@@ -53,7 +55,7 @@ class _CaffeMochaState extends State<CaffeMocha> {
                   ],
                 ),
               ),
-              SizedBox(height: 30,),
+              SizedBox(height: 35,),
               Image.asset(
                 "assets/images/caffe_mocha/Caffe_Mocha.png",
                 fit: BoxFit.cover,
@@ -312,6 +314,80 @@ class _CaffeMochaState extends State<CaffeMocha> {
                     ),
                   ),
                 ],
+              )
+            ],
+          ),
+        ),
+      ),
+      bottomNavigationBar: Container(
+        height: MediaQuery.of(context).size.height / 7,
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadiusDirectional.only(topStart: Radius.circular(19), topEnd: Radius.circular(19)),
+        ),
+        child: Padding(
+          padding: EdgeInsets.only(left: 26, right: 26, bottom: 35),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Padding(
+                padding: EdgeInsets.only(top: 21),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      "Price",
+                      style: GoogleFonts.sora(
+                        textStyle: TextStyle(
+                          color: Color(0XFF909090),
+                          fontSize: 17,
+                          fontWeight: FontWeight.w400,
+                        ),
+                      ),
+                    ),
+                    SizedBox(height: 6,),
+                    Text(
+                      "\$ 4.53",
+                      style: GoogleFonts.sora(
+                        textStyle: TextStyle(
+                          color: Color(0XFFC67C4E),
+                          fontSize: 21,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              SizedBox(
+                height: MediaQuery.of(context).size.height / 16,
+                width: MediaQuery.of(context).size.width / 1.76,
+                child: ElevatedButton(onPressed: () {
+                  Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (context) => Order(),
+                      ),
+                  );
+                },
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: Color(0XFFC67C4E),
+                      //padding: EdgeInsets.symmetric(horizontal: 85, vertical: 19),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(19),
+                      ),
+                    ),
+                    child: Text(
+                      "Buy Now",
+                      style: GoogleFonts.sora(
+                        textStyle: TextStyle(
+                          color: Color(0XFFFFFFFF),
+                          fontSize: 19,
+                          fontWeight: FontWeight.w600,
+                        )
+                      ),
+                    )
+                ),
               )
             ],
           ),

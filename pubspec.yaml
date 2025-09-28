@@ -68,6 +68,10 @@ flutter:
     - assets/icons/home_page/
     - assets/icons/caffe_mocha/
     - assets/images/caffe_mocha/
+    - assets/icons/order/
+    - assets/images/order/
+    - assets/images/delivery/
+    - assets/icons/delivery/
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see
